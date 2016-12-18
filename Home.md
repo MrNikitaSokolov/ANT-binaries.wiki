@@ -7,6 +7,7 @@ Instructions for running the binaries:
 3. Run WebCrawler.exe url1 url2 url3 ..., where url1, url2, url3, ..., urln are seed URLs.
 
 4. Enter the values during the execution of a program:
+
 * worker queue size (maximum number of links that is stored in worker before it asks the webgraph to get a new batch)
 * number of workers (number of separate threads that perform crawling)
 * number of nodes
